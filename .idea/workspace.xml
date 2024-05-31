@@ -4,7 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c0392cd8-1607-4a09-999f-fe900a26607e" name="Changes" comment="Last commit" />
+    <list default="true" id="c0392cd8-1607-4a09-999f-fe900a26607e" name="Changes" comment="Last commit">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/bll/BillBLL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/bll/BillBLL.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/bll/ClientBLL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/bll/ClientBLL.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/bll/OrderBLL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/bll/OrderBLL.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/bll/ProductBLL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/bll/ProductBLL.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/presentation/DialogController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ordersmanagement/presentation/DialogController.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -36,9 +44,9 @@
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Razvi/Desktop&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Scoala/Second year/First semester/Object Oriented Programming/OrdersManagement/pt2024_30425_cosma_razvan_assignment_3&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,

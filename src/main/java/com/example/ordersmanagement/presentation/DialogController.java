@@ -2,8 +2,8 @@ package com.example.ordersmanagement.presentation;
 
 import com.example.ordersmanagement.bll.BillBLL;
 import com.example.ordersmanagement.bll.ClientBLL;
-import com.example.ordersmanagement.bll.OrderBLL;
 import com.example.ordersmanagement.bll.ProductBLL;
+import com.example.ordersmanagement.bll.OrderBLL;
 import com.example.ordersmanagement.model.Bill;
 import com.example.ordersmanagement.model.Client;
 import com.example.ordersmanagement.model.Orders;
@@ -65,8 +65,8 @@ public class DialogController<T> {
             f3.setVisible(false);
             b2.setVisible(true);
             b3.setVisible(true);
-            List<Client> clients = ClientBLL.getData().findAll();
-            List<Product> products = ProductBLL.getData().findAll();
+            List<Client> clients = ClientBLL.findClients();
+            List<Product> products = ProductBLL.findProducts();
             b2.getItems().addAll(clients);
             b3.getItems().addAll(products);
         }
@@ -119,28 +119,28 @@ public class DialogController<T> {
             Client client = new Client(f1.getText(), f2.getText(), f3.getText());
             if (updating) {
                 client.setId(id);
-                ClientBLL.getData().update(client);
-            } else ClientBLL.getData().insert(client);
+                ClientBLL.updateClient(client);
+            } else ClientBLL.insertClient(client);
         } else if (obj.equals(Product.class)) {
             Product product = new Product(f1.getText(), Integer.parseInt(f2.getText()), Integer.parseInt(f3.getText()));
             if (updating) {
                 product.setId(id);
-                ProductBLL.getData().update(product);
-            } else ProductBLL.getData().insert(product);
+                ProductBLL.updateProduct(product);
+            } else ProductBLL.insertProduct(product);
         } else if (obj.equals(Orders.class)) {
             Orders orders = new Orders(Integer.parseInt(f1.getText()), b2.getValue().getId(), b3.getValue().getId());
             if (updating) {
                 orders.setId(id);
-                OrderBLL.getData().update(orders);
+                OrderBLL.updateOrder(orders);
             } else {
                 Product product = b3.getValue();
                 if (product.getStock()-orders.getQuantity()<0){
                     showAlert("Order quantity exceeds product stock.");
                     return;}
-                OrderBLL.getData().insert(orders);
-                BillBLL.getData().insert(new Bill(OrderBLL.getData().findAll().getLast().getId(),orders.getQuantity()*product.getPrice()));
+                OrderBLL.insertOrder(orders);
+                BillBLL.insertBill(new Bill(OrderBLL.findOrders().getLast().getId(),orders.getQuantity()*product.getPrice()));
                 product.setStock(product.getStock()-orders.getQuantity());
-                ProductBLL.getData().update(product);
+                ProductBLL.updateProduct(product);
             }
         } else System.out.println("ERROR");
         onCloseClick();}
@@ -150,15 +150,15 @@ public class DialogController<T> {
         if(obj.equals(Client.class)) {
             Client client = new Client();
             client.setId(id);
-            ClientBLL.getData().delete(client);
+            ClientBLL.deleteClient(client);
         } else if (obj.equals(Product.class)) {
             Product product = new Product();
             product.setId(id);
-            ProductBLL.getData().delete(product);
+            ProductBLL.deleteProduct(product);
         } else if (obj.equals(Orders.class)) {
             Orders orders = new Orders();
             orders.setId(id);
-            OrderBLL.getData().delete(orders);
+            OrderBLL.deleteOrder(orders);
         } else System.out.println("ERROR");
         onCloseClick();
     }
