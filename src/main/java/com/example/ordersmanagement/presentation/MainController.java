@@ -67,19 +67,19 @@ public class MainController<T> implements Initializable {
 
     @FXML
     protected void onClientClick(){
-        List<Client> objects = ClientBLL.getData().findAll();
+        List<Client> objects = ClientBLL.findClients();
         initTable((Class<T>) Client.class, (List<T>) objects);
     }
 
     @FXML
     protected void onProductClick(){
-        List<Product> objects = ProductBLL.getData().findAll();
+        List<Product> objects = ProductBLL.findProducts();
         initTable((Class<T>) Product.class, (List<T>) objects);
     }
 
     @FXML
     protected void onOrderClick(){
-        List<Orders> objects = OrderBLL.getData().findAll();
+        List<Orders> objects = OrderBLL.findOrders();
         initTable((Class<T>) Orders.class, (List<T>) objects);
     }
 
