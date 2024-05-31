@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="360.0" prefWidth="383.0" style="-fx-background-color: #333333;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ordersmanagement.presentation.MainController">
+   <children>
+      <TableView fx:id="table" layoutX="27.0" layoutY="65.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onMouseClicked="#clickMouse" prefHeight="200.0" prefWidth="325.0" />
+   
+                      <Label fx:id="welcomeText" alignment="CENTER" contentDisplay="CENTER" layoutX="67.0" layoutY="148.0" text="Orders Management" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="Bauhaus 93" size="28.0" />
+         </font></Label>
+      <Label fx:id="welcomeText1" alignment="CENTER" contentDisplay="CENTER" layoutX="65.0" layoutY="24.0" text="Orders Management" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="Bauhaus 93" size="28.0" />
+         </font></Label>
+      <MenuButton fx:id="b1" layoutX="33.0" layoutY="277.0" mnemonicParsing="false" onAction="#onClientClick" onMouseClicked="#onClientClick" styleClass="button" stylesheets="@../../../css/button.css" text="Clients" textFill="WHITE">
+        <items>
+          <MenuItem fx:id="addClient" mnemonicParsing="false" onAction="#onAddClient" text="add" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="b2" layoutX="150.0" layoutY="277.0" mnemonicParsing="false" onAction="#onProductClick" onMouseClicked="#onProductClick" styleClass="button" stylesheets="@../../../css/button.css" text="Products" textFill="WHITE">
+         <items>
+            <MenuItem fx:id="addProduct" mnemonicParsing="false" onAction="#onAddProduct" text="add" />
+         </items>
+      </MenuButton>
+      <MenuButton fx:id="b3" layoutX="280.0" layoutY="277.0" mnemonicParsing="false" onAction="#onOrderClick" onMouseClicked="#onOrderClick" styleClass="button" stylesheets="@../../../css/button.css" text="Orders" textFill="WHITE">
+         <items>
+            <MenuItem fx:id="addOrder" mnemonicParsing="false" onAction="#onAddOrder" text="add" />
+         </items>
+      </MenuButton>
+   </children>
+</AnchorPane>
