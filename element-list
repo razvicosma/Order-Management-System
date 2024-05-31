@@ -1,0 +1,7 @@
+module:com.example.ordersmanagement
+com.example.ordersmanagement
+com.example.ordersmanagement.bll
+com.example.ordersmanagement.connection
+com.example.ordersmanagement.dao
+com.example.ordersmanagement.model
+com.example.ordersmanagement.presentation
