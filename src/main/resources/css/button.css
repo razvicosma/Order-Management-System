@@ -1,0 +1,29 @@
+.button {
+    -fx-background-color: #666666;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #fff;
+}
+
+.button:hover {
+    -fx-background-color: #555555;
+}
+
+.button:focused {
+    -fx-background-color: #555555;
+}
+
+.button .context-menu {
+    -fx-background-color: #666666;
+}
+
+.button .menu-item {
+    -fx-text-fill: #fff;
+}
+
+.button .menu-item:hover {
+    -fx-background-color: #555555;
+}
+
+.button .menu-item:focused {
+    -fx-background-color: #555555;
+}

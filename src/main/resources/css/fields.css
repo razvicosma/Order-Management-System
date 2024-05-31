@@ -1,0 +1,28 @@
+.text-field {
+    -fx-background-color: #666666;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #fff;
+}
+
+.text-field:hover {
+    -fx-background-color: #555555;
+}
+
+.text-field:focused {
+    -fx-background-color: #555555;
+}
+
+.text-area {
+    -fx-background-color: #666666;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #000;
+}
+
+.text-area:hover {
+    -fx-background-color: #555555;
+}
+
+.text-area:focused {
+    -fx-background-color: #555555;
+}
+
