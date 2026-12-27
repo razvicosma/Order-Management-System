@@ -1,0 +1,12 @@
+Order Management System
+Copyright (c) 2026 Razvan-Claudiu Cosma
+
+The license in LICENSE does not cover the following material,
+which keeps its own terms.
+
+Apache Maven Wrapper (mvnw, mvnw.cmd, .mvn/)
+Licensed under the Apache License 2.0.
+
+Generated Javadoc pages and scripts, including legal/ and script-dir/
+Produced by the JDK's javadoc tool. See legal/ for the JDK, jQuery and
+jQuery UI terms.
